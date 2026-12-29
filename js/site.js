@@ -279,15 +279,21 @@
       + '&body=' + encodeURIComponent(lines.join('\n'));
     window.location.href = href;
   }
+  function inquirySubject(form) {
+    var tip = $('select[name="tip-obekt"]', form);
+    var subject = 'Запитване за безплатен оглед';
+    if (tip && tip.value.trim()) subject += ' — ' + tip.value.trim();
+    return subject;
+  }
   var homeForm = $('.contact-form');
   if (homeForm) homeForm.addEventListener('submit', function (e) {
     e.preventDefault();
-    formToMailto(homeForm, 'Заявка за консултация — NIKOM Security');
+    formToMailto(homeForm, inquirySubject(homeForm));
   });
   var ctcForm = $('.ctc-form');
   if (ctcForm) ctcForm.addEventListener('submit', function (e) {
     e.preventDefault();
-    formToMailto(ctcForm, 'Запитване — NIKOM Security');
+    formToMailto(ctcForm, inquirySubject(ctcForm));
   });
   var nlForm = $('.bl-nl-form');
   if (nlForm) nlForm.addEventListener('submit', function (e) {
