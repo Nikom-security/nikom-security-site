@@ -64,3 +64,16 @@
 .plan-card li { margin-bottom: 8px; }
 .plan-featured { border-top: 3px solid var(--accent); }
 .plan-price { margin-top: auto; color: var(--fg); font-weight: 600; }
+
+/* Gallery: photos from maintained sites */
+.site-gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 8px 0 20px; }
+@media (max-width: 720px) { .site-gallery { grid-template-columns: 1fr; } }
+.site-gallery figure { margin: 0; background: var(--bg-elev); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); overflow: hidden; }
+.site-gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.site-gallery figcaption { padding: 14px 18px; color: var(--fg-muted); font-size: 15px; }
+.site-gallery figure.ba { position: relative; }
+.site-gallery figure.ba img { aspect-ratio: 3 / 4; }
+.site-gallery .ba-label { position: absolute; top: 12px; left: 12px; background: var(--accent);
+  color: var(--on-accent, #111); font-weight: 700; font-size: 13px; letter-spacing: .06em;
+  text-transform: uppercase; padding: 5px 12px; border-radius: 999px; }
