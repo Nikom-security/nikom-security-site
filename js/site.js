@@ -180,7 +180,7 @@
   /* ---------- Projects filter ---------- */
   var SECTORS = {
     'Всички': 'all', 'Здравеопазване': 'healthcare', 'Хотели': 'hotel',
-    'Ритейл': 'retail', 'Складове': 'industrial', 'Държавни': 'government'
+    'Ритейл': 'retail', 'Складове': 'industrial', 'Държавни': 'government', 'Жилищни': 'residential'
   };
   var prjCards = $$('.prj-card');
   if (prjCards.length) {
