@@ -157,3 +157,46 @@
 @media(max-width:1080px){.nh-system-grid{grid-template-columns:1fr 1fr}.nh-steps{grid-template-columns:repeat(3,1fr)}.nh-project-grid{grid-template-columns:1fr 1fr}.nh-project-wide{grid-column:span 2;grid-row:auto}.nh-sector-grid{grid-template-columns:1fr 1fr}.nh-trust-grid{grid-template-columns:repeat(3,1fr)}.nh-trust-grid div{border-top:1px solid rgba(11,13,16,.18)}}
 @media(max-width:860px){.nh-hero-grid,.nh-faq-grid{grid-template-columns:1fr}.nh-hero-photo img{height:460px}.nh-building{padding:14px}.nh-tag{position:static;margin:6px 4px 0 0}.nh-building svg{margin-bottom:8px}}
 @media(max-width:600px){.nh-system-grid,.nh-steps,.nh-project-grid,.nh-sector-grid{grid-template-columns:1fr}.nh-project-wide{grid-column:auto}.nh-trust-grid{grid-template-columns:1fr 1fr}.nh-hero-photo img{height:390px}.nh-cta .btn{width:100%;justify-content:center}}
+
+/* Homepage reworked after smartalarm.bg structure (preview, not published) */
+.sa-hero{position:relative;background:var(--ink-950);color:#F5F2EB;overflow:hidden;min-height:min(88vh,820px);display:flex;align-items:center}
+.sa-hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center right}
+.sa-hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,13,16,.92) 0%,rgba(11,13,16,.78) 42%,rgba(11,13,16,.28) 72%,rgba(11,13,16,.12) 100%),linear-gradient(0deg,rgba(11,13,16,.72),transparent 42%)}
+.sa-hero-inner{position:relative;padding-block:clamp(72px,11vw,140px);max-width:1240px}
+.sa-eyebrow{color:#F2A33C}
+.sa-eyebrow::before{background:#F28C28;box-shadow:0 0 0 4px rgba(242,140,40,.25)}
+.sa-h1{color:#fff;max-width:15ch;margin-top:18px}
+.sa-h1 em{font-style:normal;color:var(--accent)}
+.sa-lead{font-size:clamp(18px,1.6vw,22px);line-height:1.55;color:#D6DCE5;max-width:56ch;margin:24px 0 30px}
+.sa-ghost{color:#fff;border-color:rgba(255,255,255,.4)}
+.sa-ghost:hover{background:rgba(255,255,255,.1)}
+.sa-contactbar{background:var(--ink-900);color:#F5F2EB;border-block:1px solid rgba(255,255,255,.1)}
+.sa-contactbar-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.sa-contactbar-grid>*{padding:24px 26px;border-left:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column;gap:4px}
+.sa-contactbar-grid>*:first-child{border-left:0;padding-left:0}
+.sa-cb-label{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#F2A33C;font-weight:700}
+.sa-contactbar strong{font-family:Geologica,sans-serif;font-size:clamp(17px,1.7vw,22px);color:#fff;overflow-wrap:anywhere}
+.sa-contactbar a:hover strong{color:var(--accent)}
+.sa-trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px}
+.sa-trust-card{background:var(--bg-elev);border:1px solid var(--border);border-top:3px solid #F28C28;border-radius:var(--radius-lg);padding:clamp(24px,3vw,36px)}
+.sa-trust-num{font-family:Geologica,sans-serif;font-size:clamp(42px,4.5vw,62px);font-weight:700;line-height:1;color:#F28C28}
+.sa-trust-card h3{font-size:22px;margin:14px 0 10px}
+.sa-trust-card p{color:var(--fg-muted);margin:0;line-height:1.6}
+.sa-cta-banner{background:linear-gradient(100deg,#D96F06,#F28C28 55%,#F5A83D);color:#1A1002}
+.sa-cta-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding-block:clamp(34px,5vw,56px)}
+.sa-cta-inner h2{font-family:Geologica,sans-serif;font-size:clamp(24px,3vw,38px);line-height:1.15;margin:0;max-width:26ch;color:#1A1002}
+.sa-cta-btn{background:var(--ink-950);color:#fff;border-color:var(--ink-950);white-space:nowrap}
+.sa-cta-btn:hover{background:var(--ink-800);transform:translateY(-1px)}
+.sa-icon{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:14px;background:rgba(242,140,40,.14);color:#E07B12;margin-bottom:6px}
+html[data-theme="dark"] .sa-icon{color:#F2A33C}
+@media(max-width:860px){
+ .sa-hero{min-height:auto}
+ .sa-hero-bg{object-position:68% center}
+ .sa-hero-shade{background:linear-gradient(0deg,rgba(11,13,16,.94) 8%,rgba(11,13,16,.72) 55%,rgba(11,13,16,.35))}
+ .sa-contactbar-grid{grid-template-columns:1fr}
+ .sa-contactbar-grid>*{border-left:0;border-top:1px solid rgba(255,255,255,.12);padding:18px 0}
+ .sa-contactbar-grid>*:first-child{border-top:0}
+ .sa-trust-grid{grid-template-columns:1fr}
+ .sa-cta-inner{flex-direction:column;align-items:flex-start}
+ .sa-cta-btn{width:100%;justify-content:center}
+}
