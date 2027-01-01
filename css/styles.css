@@ -226,10 +226,11 @@ section + section { border-top: 1px solid var(--border); }
   background: color-mix(in oklab, var(--bg) 82%, transparent);
   border-bottom: 1px solid transparent; transition: border-color .2s, background-color .2s; }
 .hdr-wrap.scrolled { border-color: var(--border); }
-.hdr { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 16px; height: 76px; }
+.hdr { display: grid; grid-template-columns: max-content 1fr max-content; align-items: center; gap: 16px; height: 76px; }
 .hdr.scrolled { height: 64px; }
 .hdr .brand { justify-self: start; display: flex; align-items: center; gap: 10px; font-family: 'Geologica';
-  font-weight: 600; font-size: 17px; letter-spacing: .02em; }
+  font-weight: 600; font-size: 17px; letter-spacing: .02em; flex-shrink: 0; }
+.hdr .brand img { height: 44px; width: auto; max-width: none; flex-shrink: 0; }
 .brand-mark {
   width: 32px; height: 32px; border-radius: 8px; display: grid; place-items: center;
   background: var(--accent); color: var(--accent-ink); font-weight: 700; font-size: 14px;
@@ -272,7 +273,7 @@ section + section { border-top: 1px solid var(--border); }
 /* ===== Mobile menu ===== */
 .menu-toggle { display: none; }
 @media (max-width: 1380px) {
-  .hdr nav.primary a { padding: 10px 8px; font-size: 13.5px; }
+  .hdr nav.primary a { padding: 10px 7px; font-size: 13px; }
   .hdr { gap: 10px; }
 }
 @media (max-width: 1180px) {
