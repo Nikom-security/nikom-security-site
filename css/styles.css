@@ -235,9 +235,9 @@ section + section { border-top: 1px solid var(--border); }
   background: var(--accent); color: var(--accent-ink); font-weight: 700; font-size: 14px;
   box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--accent-ink) 18%, transparent);
 }
-.hdr nav.primary { justify-self: center; display: flex; gap: 4px; margin: 0; }
+.hdr nav.primary { justify-self: center; display: flex; gap: 2px; margin: 0; flex-wrap: nowrap; }
 .hdr nav.primary a {
-  position: relative; padding: 10px 14px; font-size: 14.5px; font-weight: 500;
+  position: relative; padding: 10px 11px; font-size: 14.5px; font-weight: 500; white-space: nowrap;
   color: var(--fg-muted); border-radius: 8px; font-family: 'Geologica';
 }
 .hdr nav.primary a:hover { color: var(--fg); }
@@ -271,6 +271,14 @@ section + section { border-top: 1px solid var(--border); }
 
 /* ===== Mobile menu ===== */
 .menu-toggle { display: none; }
+@media (max-width: 1380px) {
+  .hdr nav.primary a { padding: 10px 8px; font-size: 13.5px; }
+  .hdr { gap: 10px; }
+}
+@media (max-width: 1180px) {
+  .hdr nav.primary, .hdr .desktop-only { display: none; }
+  .menu-toggle { display: grid; }
+}
 @media (max-width: 920px) {
   .hdr nav.primary, .hdr .desktop-only { display: none; }
   .menu-toggle { display: grid; }
